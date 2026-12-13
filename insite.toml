@@ -1,0 +1,5 @@
+[resources]
+stylesheet = "style.css"
+
+[compiler]
+allow-markdown-html = true

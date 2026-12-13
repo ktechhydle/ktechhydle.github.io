@@ -1,0 +1,5 @@
+I was born in Colorado around 2008, and have since been living in the Grand County area. I grew up skateboarding, snowboarding, wake surfing- basically any sport with a board below my feet, with a little bit of biking in there too.
+
+During winters (and parts of my summer) I train competitive half-pipe snowboarding at Copper mountain. The engineering side of me gets to flourish in the spring, when our competition season calms down and I begin to focus on month-long projects for the summer. Most of my projects come from "hair brain" ideas that I bring to life. Some are successful, some are still on the drawing board, and some never make it, but in the end I enjoy the process of going from thought to reality.
+
+Engineering is the perfect intersection of math, physics, chemistry, and even determination. For that reason, I love it deeply. If you ever find yourself near power lines, windmills, trains, planes, or basically anything that moves or does something, enjoy it. I find it fun to admire and appreciate human engineering, and our capability as a species to understand and build the modern world.

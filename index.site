@@ -1,0 +1,42 @@
+.section site_link_bar:
+   md "[Home](/) [/ Blog](/blog/) [/ About](/about/)"
+
+.section nav_bar:
+    ld horizontal, left
+    md "**[Keller Hydle](/)**"
+    exp
+    jmp site_link_bar
+    str
+
+.page "Home", "/":
+    jmp nav_bar
+    ld vertical, center
+    mdf "src/home.md"
+    str
+
+.page "blog", "/blog/":
+    jmp nav_bar
+    ld vertical, center
+    md "# Blog"
+    md "See my latest projects"
+    md "### [bmidi: The challenges of designing a MIDI-To-Motion Engine](/blog/1/) - September 7th, 2026"
+    str
+
+.page "bmidi: The challenges of designing a MIDI-To-Motion Engine", "/blog/1/":
+    jmp nav_bar
+    ld horizontal, center
+    exp
+    mdf "src/blog/1.md"
+    exp
+    str
+
+.page "About", "/about/":
+    jmp nav_bar
+    ld vertical, center
+    md "# About"
+    ld horizontal, center
+    exp
+    mdf "src/about.md"
+    exp
+    str
+    str
