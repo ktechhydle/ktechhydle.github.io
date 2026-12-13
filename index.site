@@ -19,6 +19,7 @@
     ld vertical, center
     md "# Blog"
     md "See my latest projects"
+    md "### [The OpenPEMF project](/blog/2/) - December 13th, 2026"
     md "### [bmidi: The challenges of designing a MIDI-To-Motion Engine](/blog/1/) - September 7th, 2026"
     str
 
@@ -27,6 +28,14 @@
     ld horizontal, center
     exp
     mdf "src/blog/1.md"
+    exp
+    str
+
+.page " The OpenPEMF project", "/blog/2/":
+    jmp nav_bar
+    ld horizontal, center
+    exp
+    mdf "src/blog/2.md"
     exp
     str
 
