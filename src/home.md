@@ -1,4 +1,4 @@
-## Hello! 
+# Hello! 
 
 I am **Keller Hydle**, an engineering student from Colorado passionate about all things electrical and mechanical.
 
