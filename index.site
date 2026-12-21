@@ -14,7 +14,7 @@
     mdf "src/home.md"
     str
 
-.page "blog", "/blog/":
+.page "Blog", "/blog/":
     jmp nav_bar
     ld vertical, center
     md "# Blog"
